@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seminars & Booking | SkillEd.Co</title>
+    <meta name="description" content="Browse SkillEd.Co character development and industry readiness seminars. Host a free or affordable workshop at your school.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Full-Page Background Video -->
+    <div class="bg-video-container">
+        <video class="bg-video" autoplay loop muted playsinline>
+            <source src="background.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header header-minimal" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                SkillEd<span>.Co</span>
+            </a>
+            
+            <button class="drawer-toggle-btn" id="drawer-toggle" aria-label="Toggle Navigation Hub">
+                <span class="drawer-toggle-text">EXPLORE</span>
+                <span class="drawer-toggle-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-content-wrapper">
+        <div class="container">
+            <!-- Core Pillars Section -->
+            <section class="pillars" id="pillars">
+                <div class="section-header reveal-up" style="animation: reveal-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;">
+                    <h2>Our Three Core Pillars</h2>
+                    <p>We construct our learning modules strictly around the development of three distinct dimensions of a future Indian citizen.</p>
+                </div>
+                <div class="pillars-grid reveal-up" style="animation: reveal-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; animation-delay: 0.1s;">
+                    <!-- Pillar 1: Ethical & Moral -->
+                    <div class="pillar-card glass-card">
+                        <div class="pillar-icon-wrapper ethics-color">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Ethical Values</h3>
+                        <p>Instilling core integrity, honesty, and empathy. We teach students how to navigate real-world moral dilemmas, emphasizing clean professional code and community empathy before material gains.</p>
+                    </div>
+
+                    <!-- Pillar 2: Civilized Citizenship -->
+                    <div class="pillar-card glass-card">
+                        <div class="pillar-icon-wrapper citizen-color">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Civilized Citizenship</h3>
+                        <p>Cultivating civic consciousness and respectful social behavior. We teach rights, community responsibilities, environmental care, and respect for diversity to foster civil harmony.</p>
+                    </div>
+
+                    <!-- Pillar 3: Industry Employability -->
+                    <div class="pillar-card glass-card">
+                        <div class="pillar-icon-wrapper employ-color">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 11v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Employable Skills</h3>
+                        <p>Providing the toolkit to excel in modern industry. From logical algorithmic reasoning and coding principles to conversational English, financial literacy, and career planning.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seminars Section -->
+            <section class="seminars" id="seminars">
+                <div class="section-header reveal-up" style="animation: reveal-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;">
+                    <h2>Seminar Selector</h2>
+                    <p>Select a track to discover the character-building and career readiness seminars we deliver to classrooms.</p>
+                </div>
+                
+                <div class="seminar-tab-container glass-card reveal-up" style="animation: reveal-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; animation-delay: 0.15s;">
+                    <div class="seminar-tabs">
+                        <button class="tab-btn active" data-target="sem-ethics">Ethical Mindset</button>
+                        <button class="tab-btn" data-target="sem-civic">Civic Duty</button>
+                        <button class="tab-btn" data-target="sem-speech">Communication</button>
+                        <button class="tab-btn" data-target="sem-tech">Logic & Code</button>
+                    </div>
+                    
+                    <div class="seminar-content-wrapper">
+                        <!-- Seminar Tab 1 -->
+                        <div class="seminar-tab-content active" id="sem-ethics">
+                            <div class="seminar-content-flex">
+                                <div class="seminar-details-pane">
+                                    <span class="seminar-tag ethics-tag">Pillar: Ethical Values</span>
+                                    <h3>Ethical Leadership & Moral Action</h3>
+                                    <p>An interactive, discussion-led workshop designed to help students formulate a personal code of integrity. We use real-world industry case studies—covering data privacy dilemmas and software safety—to teach ethical decision-making frameworks before students set foot in the corporate world.</p>
+                                    <div class="seminar-meta">
+                                        <div class="meta-item"><strong>Duration:</strong> 3 Hours</div>
+                                        <div class="meta-item"><strong>Audience:</strong> Grades 9 to 12</div>
+                                    </div>
+                                </div>
+                                <div class="seminar-highlights-pane">
+                                    <h4>What Students Learn:</h4>
+                                    <ul>
+                                        <li>Solving ethical conflicts (Honesty vs. Gain)</li>
+                                        <li>Principles of moral leadership and responsibility</li>
+                                        <li>Digital ethics, data protection, and IP respect</li>
+                                        <li>Building empathy-first community solutions</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seminar Tab 2 -->
+                        <div class="seminar-tab-content" id="sem-civic">
+                            <div class="seminar-content-flex">
+                                <div class="seminar-details-pane">
+                                    <span class="seminar-tag citizen-tag">Pillar: Civilized Citizenship</span>
+                                    <h3>The Civilized Citizen: Social Responsibility</h3>
+                                    <p>This module goes beyond basic civic classes to foster proactive, civilized participation. We discuss local government operations, environmental resource conservation, respectful dialogue, and the importance of active volunteering in solving community problems.</p>
+                                    <div class="seminar-meta">
+                                        <div class="meta-item"><strong>Duration:</strong> 2.5 Hours</div>
+                                        <div class="meta-item"><strong>Audience:</strong> Grades 8 to 10</div>
+                                    </div>
+                                </div>
+                                <div class="seminar-highlights-pane">
+                                    <h4>What Students Learn:</h4>
+                                    <ul>
+                                        <li>Understanding local government channels</li>
+                                        <li>Civic rights and responsibilities in everyday life</li>
+                                        <li>Environmental consciousness and sustainability</li>
+                                        <li>Constructive civil dialogue and diversity respect</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seminar Tab 3 -->
+                        <div class="seminar-tab-content" id="sem-speech">
+                            <div class="seminar-content-flex">
+                                <div class="seminar-details-pane">
+                                    <span class="seminar-tag employ-tag">Pillar: Employability</span>
+                                    <h3>Conversational Presence & Teamwork</h3>
+                                    <p>An action-oriented bootcamp where students practice public speaking, collaborative problem-solving, and professional presence. Through simulation exercises, we build the core soft skills, listening capacity, and active confidence that modern companies value.</p>
+                                    <div class="seminar-meta">
+                                        <div class="meta-item"><strong>Duration:</strong> 4 Hours</div>
+                                        <div class="meta-item"><strong>Audience:</strong> Grades 10 to 12</div>
+                                    </div>
+                                </div>
+                                <div class="seminar-highlights-pane">
+                                    <h4>What Students Learn:</h4>
+                                    <ul>
+                                        <li>Active listening and constructive feedback</li>
+                                        <li>Organizing thoughts quickly under pressure</li>
+                                        <li>Collaborative communication and team exercises</li>
+                                        <li>Basic resume structuring and email etiquette</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seminar Tab 4 -->
+                        <div class="seminar-tab-content" id="sem-tech">
+                            <div class="seminar-content-flex">
+                                <div class="seminar-details-pane">
+                                    <span class="seminar-tag employ-tag">Pillar: Tech Readiness</span>
+                                    <h3>Algorithmic Thinking & Practical Tech</h3>
+                                    <p>Demystifying computers and algorithms for school students. Rather than memorizing coding syntax, we focus on logic formulation, pseudo-coding, understanding data flows, and exploring how modern tools (like database structures and AI) address practical problems.</p>
+                                    <div class="seminar-meta">
+                                        <div class="meta-item"><strong>Duration:</strong> 4 Hours</div>
+                                        <div class="meta-item"><strong>Audience:</strong> Grades 9 to 12</div>
+                                    </div>
+                                </div>
+                                <div class="seminar-highlights-pane">
+                                    <h4>What Students Learn:</h4>
+                                    <ul>
+                                        <li>Deconstructing complex challenges into small steps</li>
+                                        <li>Variables, logical branches, and loops</li>
+                                        <li>How data is structured and processed</li>
+                                        <li>Ethical applications of emerging AI systems</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact & Booking Section -->
+            <section class="contact" id="contact">
+                <div class="contact-grid reveal-up" style="animation: reveal-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; animation-delay: 0.2s;">
+                    <div class="contact-info">
+                        <h2>Connect with the Mission</h2>
+                        <p>Whether you represent a school wanting to schedule a free seminar, or you're an industry professional wishing to volunteer as a mentor, write to us.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon glass-card">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                                        <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:info@skilled.co">info@skilled.co</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-card glass-card">
+                        <form action="#" method="POST" class="contact-form" id="seminar-form">
+                            <h3>Host or Support a Seminar</h3>
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="fullName" required placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="schoolName">School Name</label>
+                                <input type="text" id="schoolName" name="schoolName" placeholder="e.g., Army Public School">
+                            </div>
+                            <div class="form-group">
+                                <label for="role">Your Role</label>
+                                <select id="role" name="role">
+                                    <option value="educator">School Principal / Teacher</option>
+                                    <option value="professional">Industry Professional (Volunteer)</option>
+                                    <option value="parent">Parent</option>
+                                    <option value="student">Student</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">How would you like to cooperate?</label>
+                                <textarea id="message" name="message" rows="3" required placeholder="e.g., I want to request a free seminar."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit">Send Message</button>
+                        </form>
+
+                        <!-- Success Message Section -->
+                        <div id="form-success" class="form-success-container">
+                            <div class="success-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3>Submission Successful!</h3>
+                            <p>Thank you for reaching out. We will get back to you within 2 business days.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Slide-Out Content Drawer (Global Navigation Hub) -->
+    <div id="content-drawer" class="content-drawer">
+        <div class="drawer-header">
+            <span class="drawer-title">Navigation Hub</span>
+            <button class="drawer-close-btn" id="drawer-close" aria-label="Close Navigation Hub">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="drawer-nav-menu">
+            <a href="index.html" class="drawer-menu-item" id="menu-home">
+                <span class="menu-num">01</span> Home
+            </a>
+            <a href="mission.html" class="drawer-menu-item" id="menu-mission">
+                <span class="menu-num">02</span> Our Mission
+            </a>
+            <a href="seminars.html" class="drawer-menu-item active" id="menu-seminars">
+                <span class="menu-num">03</span> Seminars
+            </a>
+            <a href="resources.html" class="drawer-menu-item" id="menu-resources">
+                <span class="menu-num">04</span> Resources
+            </a>
+        </div>
+
+        <!-- Mini Helper Widget at bottom of drawer -->
+        <div class="drawer-footer-widget">
+            <div class="mini-stats-card glass-card">
+                <h4>Impact Quick Metrics</h4>
+                <div class="mini-stats-row">
+                    <div class="mini-stat">
+                        <span class="val">12K+</span>
+                        <span class="lbl">Students</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="val">80+</span>
+                        <span class="lbl">Schools</span>
+                    </div>
+                </div>
+                <a href="seminars.html#contact" class="btn btn-primary btn-sm btn-block" style="margin-top: 15px;">Host a Seminar</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">SkillEd<span>.Co</span></a>
+                <p>Nurturing ethical, civilized, and employable youth across India. A registered educational trust initiative.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="mission.html">Our Mission</a>
+                <a href="seminars.html">Seminars</a>
+                <a href="resources.html">Resources</a>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Pillars</h4>
+                <a href="seminars.html#pillars">Ethical Values</a>
+                <a href="seminars.html#pillars">Civic Duty</a>
+                <a href="seminars.html#pillars">Soft Skills</a>
+                <a href="seminars.html#pillars">Coding & Logic</a>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Stay updated with our latest seminar schedules and student impact statistics.</p>
+                <form action="#" class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Email for newsletter">
+                    <button type="submit" aria-label="Subscribe">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 SkillEd.Co. All rights reserved. Registered Non-Profit Trust, Government of India.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS Controller -->
+    <script>
+        // --- Content Drawer Toggling ---
+        const drawerToggle = document.getElementById('drawer-toggle');
+        const drawerClose = document.getElementById('drawer-close');
+        const contentDrawer = document.getElementById('content-drawer');
+
+        function openDrawer() {
+            contentDrawer.classList.add('active');
+            document.body.classList.add('drawer-open');
+            if (drawerToggle) drawerToggle.setAttribute('aria-expanded', 'true');
+        }
+
+        function closeDrawer() {
+            contentDrawer.classList.remove('active');
+            document.body.classList.remove('drawer-open');
+            if (drawerToggle) drawerToggle.setAttribute('aria-expanded', 'false');
+        }
+
+        if (drawerToggle) drawerToggle.addEventListener('click', openDrawer);
+        if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+
+        // Header Scroll Shadow
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // --- Interactive Seminar Tab Switcher ---
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const targetId = button.getAttribute('data-target');
+                
+                // Toggle Buttons
+                tabButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                // Toggle Content Pane
+                const contents = document.querySelectorAll('.seminar-tab-content');
+                contents.forEach(content => content.classList.remove('active'));
+                
+                const targetContent = document.getElementById(targetId);
+                if (targetContent) {
+                    targetContent.classList.add('active');
+                }
+            });
+        });
+
+        // --- Contact Form Feedback Handler ---
+        const seminarForm = document.getElementById('seminar-form');
+        const formSuccess = document.getElementById('form-success');
+        if (seminarForm && formSuccess) {
+            seminarForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                // Smoothly fade out the form elements
+                seminarForm.style.transition = 'opacity 0.4s ease';
+                seminarForm.style.opacity = '0';
+                
+                setTimeout(() => {
+                    seminarForm.style.display = 'none';
+                    formSuccess.classList.add('visible');
+                }, 400);
+            });
+        }
+
+        // --- Newsletter Form Feedback Handler ---
+        const newsletterForm = document.getElementById('newsletter-form');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const input = newsletterForm.querySelector('input');
+                const button = newsletterForm.querySelector('button');
+                input.value = '';
+                input.placeholder = 'Subscribed!';
+                button.style.backgroundColor = 'var(--secondary)';
+                setTimeout(() => {
+                    input.placeholder = 'Your Email Address';
+                    button.style.backgroundColor = '';
+                }, 3000);
+            });
+        }
+
+        // --- Smooth Scroll & Pulse Animation for internal/external hashes ---
+        function triggerHighlight(targetId) {
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                const card = targetElement.querySelector('.glass-card') || targetElement;
+                if (card) {
+                    card.classList.remove('nav-highlight-pulse');
+                    void card.offsetWidth;
+                    card.classList.add('nav-highlight-pulse');
+                    setTimeout(() => {
+                        card.classList.remove('nav-highlight-pulse');
+                    }, 1400);
+                }
+            }
+        }
+
+        document.querySelectorAll('a[href*="#"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const url = new URL(link.href);
+                if (url.pathname === window.location.pathname || (url.pathname.endsWith('/') && window.location.pathname.endsWith('seminars.html')) || window.location.pathname === '/' || url.pathname === '') {
+                    const hash = url.hash.substring(1);
+                    if (hash) {
+                        e.preventDefault();
+                        closeDrawer();
+                        triggerHighlight(hash);
+                    }
+                }
+            });
+        });
+
+        window.addEventListener('load', () => {
+            if (window.location.hash) {
+                const hashId = window.location.hash.substring(1);
+                setTimeout(() => {
+                    triggerHighlight(hashId);
+                }, 300);
+            }
+        });
+
+        // Auto-pause background video after 5 loops
+        const bgVideo = document.querySelector('.bg-video');
+        if (bgVideo) {
+            let loopCount = 0;
+            let lastTime = 0;
+            bgVideo.addEventListener('timeupdate', () => {
+                if (lastTime - bgVideo.currentTime > 1) {
+                    loopCount++;
+                    if (loopCount >= 5) {
+                        bgVideo.pause();
+                        bgVideo.removeAttribute('loop');
+                        console.log("Background video paused after 5 loops to save resources.");
+                    }
+                }
+                lastTime = bgVideo.currentTime;
+            });
+        }
+    </script>
+</body>
+</html>

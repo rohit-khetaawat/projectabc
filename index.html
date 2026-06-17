@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillEd.Co | Nurturing Ethical, Civilized, and Employable Citizens</title>
+    <meta name="description" content="SkillEd.Co conducts free and affordable seminars for school students in India to build ethical, civilized, and employable human beings.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Full-Page Background Video -->
+    <div class="bg-video-container">
+        <video class="bg-video" autoplay loop muted playsinline>
+            <source src="background.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header header-minimal" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                SkillEd<span>.Co</span>
+            </a>
+            
+            <button class="drawer-toggle-btn" id="drawer-toggle" aria-label="Toggle Navigation Hub">
+                <span class="drawer-toggle-text">EXPLORE</span>
+                <span class="drawer-toggle-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Dynamic Quotes Portal -->
+        <section class="quotes-portal-section" id="quotes-portal">
+            <div class="container quotes-container">
+                <div class="quote-slider">
+                    <!-- Quote 1 -->
+                    <div class="quote-card active" data-index="0">
+                        <div class="quote-symbol">“</div>
+                        <blockquote class="quote-text">
+                            Education is not the learning of facts, but the training of the mind to think.
+                        </blockquote>
+                        <cite class="quote-author">— Albert Einstein</cite>
+                    </div>
+                    <!-- Quote 2 -->
+                    <div class="quote-card" data-index="1">
+                        <div class="quote-symbol">“</div>
+                        <blockquote class="quote-text">
+                            The essence of science is independent thinking, hard work, and discovery.
+                        </blockquote>
+                        <cite class="quote-author">— Sir C.V. Raman</cite>
+                    </div>
+                    <!-- Quote 3 -->
+                    <div class="quote-card" data-index="2">
+                        <div class="quote-symbol">“</div>
+                        <blockquote class="quote-text">
+                            Education is the manifestation of the perfection already in man.
+                        </blockquote>
+                        <cite class="quote-author">— Swami Vivekananda</cite>
+                    </div>
+                    <!-- Quote 4 -->
+                    <div class="quote-card" data-index="3">
+                        <div class="quote-symbol">“</div>
+                        <blockquote class="quote-text">
+                            By education, I mean an all-round drawing out of the best in the child and man—body, mind, and spirit.
+                        </blockquote>
+                        <cite class="quote-author">— Mahatma Gandhi</cite>
+                    </div>
+                    <!-- Quote 5 -->
+                    <div class="quote-card" data-index="4">
+                        <div class="quote-symbol">“</div>
+                        <blockquote class="quote-text">
+                            Awake, arise and educate, smash traditions—liberate!
+                        </blockquote>
+                        <cite class="quote-author">— Savitribai Phule</cite>
+                    </div>
+                    <!-- Quote 6 -->
+                    <div class="quote-card" data-index="5">
+                        <div class="quote-symbol">“</div>
+                        <blockquote class="quote-text">
+                            Education should lead to economic independence and self-reliance for livelihood.
+                        </blockquote>
+                        <cite class="quote-author">— Dr. B.R. Ambedkar</cite>
+                    </div>
+                    <!-- Quote 7 -->
+                    <div class="quote-card" data-index="6">
+                        <div class="quote-symbol">“</div>
+                        <blockquote class="quote-text">
+                            Learning gives creativity, creativity leads to thinking, thinking provides knowledge, and knowledge makes you great.
+                        </blockquote>
+                        <cite class="quote-author">— Dr. A.P.J. Abdul Kalam</cite>
+                    </div>
+                </div>
+
+                <!-- Quote Controls -->
+                <div class="quote-controls">
+                    <button class="quote-control-btn prev-btn" id="quote-prev" aria-label="Previous quote">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="quote-indicators" id="quote-indicators">
+                        <button class="quote-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                        <button class="quote-dot" data-slide="1" aria-label="Go to slide 2"></button>
+                        <button class="quote-dot" data-slide="2" aria-label="Go to slide 3"></button>
+                        <button class="quote-dot" data-slide="3" aria-label="Go to slide 4"></button>
+                        <button class="quote-dot" data-slide="4" aria-label="Go to slide 5"></button>
+                        <button class="quote-dot" data-slide="5" aria-label="Go to slide 6"></button>
+                        <button class="quote-dot" data-slide="6" aria-label="Go to slide 7"></button>
+                    </div>
+                    <button class="quote-control-btn next-btn" id="quote-next" aria-label="Next quote">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    <!-- Slide-Out Content Drawer (Global Navigation Hub) -->
+    <div id="content-drawer" class="content-drawer">
+        <div class="drawer-header">
+            <span class="drawer-title">Navigation Hub</span>
+            <button class="drawer-close-btn" id="drawer-close" aria-label="Close Navigation Hub">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        
+        <div class="drawer-nav-menu">
+            <a href="index.html" class="drawer-menu-item active" id="menu-home">
+                <span class="menu-num">01</span> Home
+            </a>
+            <a href="mission.html" class="drawer-menu-item" id="menu-mission">
+                <span class="menu-num">02</span> Our Mission
+            </a>
+            <a href="seminars.html" class="drawer-menu-item" id="menu-seminars">
+                <span class="menu-num">03</span> Seminars
+            </a>
+            <a href="resources.html" class="drawer-menu-item" id="menu-resources">
+                <span class="menu-num">04</span> Resources
+            </a>
+        </div>
+
+        <!-- Mini Helper Widget at bottom of drawer -->
+        <div class="drawer-footer-widget">
+            <div class="mini-stats-card glass-card">
+                <h4>Impact Quick Metrics</h4>
+                <div class="mini-stats-row">
+                    <div class="mini-stat">
+                        <span class="val">12K+</span>
+                        <span class="lbl">Students</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="val">80+</span>
+                        <span class="lbl">Schools</span>
+                    </div>
+                </div>
+                <a href="seminars.html#contact" class="btn btn-primary btn-sm btn-block" style="margin-top: 15px;">Host a Seminar</a>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">SkillEd<span>.Co</span></a>
+                <p>Nurturing ethical, civilized, and employable youth across India. A registered educational trust initiative.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="mission.html">Our Mission</a>
+                <a href="seminars.html">Seminars</a>
+                <a href="resources.html">Resources</a>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Pillars</h4>
+                <a href="seminars.html#pillars">Ethical Values</a>
+                <a href="seminars.html#pillars">Civic Duty</a>
+                <a href="seminars.html#pillars">Soft Skills</a>
+                <a href="seminars.html#pillars">Coding & Logic</a>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Stay updated with our latest seminar schedules and student impact statistics.</p>
+                <form action="#" class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Email for newsletter">
+                    <button type="submit" aria-label="Subscribe">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 SkillEd.Co. All rights reserved. Registered Non-Profit Trust, Government of India.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS Controller -->
+    <script>
+        // --- Quote Slideshow Logic ---
+        const quoteCards = document.querySelectorAll('.quote-card');
+        const quoteDots = document.querySelectorAll('.quote-dot');
+        const quotePrev = document.getElementById('quote-prev');
+        const quoteNext = document.getElementById('quote-next');
+        let currentQuoteIndex = 0;
+        let quoteInterval;
+
+        function showQuote(index) {
+            quoteCards.forEach(card => card.classList.remove('active'));
+            quoteDots.forEach(dot => dot.classList.remove('active'));
+            
+            quoteCards[index].classList.add('active');
+            quoteDots[index].classList.add('active');
+            currentQuoteIndex = index;
+        }
+
+        function nextQuote() {
+            let nextIndex = (currentQuoteIndex + 1) % quoteCards.length;
+            showQuote(nextIndex);
+        }
+
+        function prevQuote() {
+            let prevIndex = (currentQuoteIndex - 1 + quoteCards.length) % quoteCards.length;
+            showQuote(prevIndex);
+        }
+
+        function startAutoSlide() {
+            clearInterval(quoteInterval);
+            quoteInterval = setInterval(nextQuote, 6500);
+        }
+
+        if (quoteNext && quotePrev) {
+            quoteNext.addEventListener('click', () => {
+                nextQuote();
+                startAutoSlide();
+            });
+            quotePrev.addEventListener('click', () => {
+                prevQuote();
+                startAutoSlide();
+            });
+        }
+
+        quoteDots.forEach((dot, idx) => {
+            dot.addEventListener('click', () => {
+                showQuote(idx);
+                startAutoSlide();
+            });
+        });
+
+        // Initialize slideshow
+        startAutoSlide();
+
+        // --- Content Drawer Toggling ---
+        const drawerToggle = document.getElementById('drawer-toggle');
+        const drawerClose = document.getElementById('drawer-close');
+        const contentDrawer = document.getElementById('content-drawer');
+
+        function openDrawer() {
+            contentDrawer.classList.add('active');
+            document.body.classList.add('drawer-open');
+            if (drawerToggle) drawerToggle.setAttribute('aria-expanded', 'true');
+        }
+
+        function closeDrawer() {
+            contentDrawer.classList.remove('active');
+            document.body.classList.remove('drawer-open');
+            if (drawerToggle) drawerToggle.setAttribute('aria-expanded', 'false');
+        }
+
+        if (drawerToggle) drawerToggle.addEventListener('click', openDrawer);
+        if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+
+        // Header Scroll Shadow
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // --- Newsletter Form Feedback Handler ---
+        const newsletterForm = document.getElementById('newsletter-form');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const input = newsletterForm.querySelector('input');
+                const button = newsletterForm.querySelector('button');
+                input.value = '';
+                input.placeholder = 'Subscribed!';
+                button.style.backgroundColor = 'var(--secondary)';
+                setTimeout(() => {
+                    input.placeholder = 'Your Email Address';
+                    button.style.backgroundColor = '';
+                }, 3000);
+            });
+        }
+
+        // --- Smooth Scroll & Pulse Animation for internal/external hashes ---
+        function triggerHighlight(targetId) {
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                const card = targetElement.querySelector('.glass-card') || targetElement;
+                if (card) {
+                    card.classList.remove('nav-highlight-pulse');
+                    void card.offsetWidth;
+                    card.classList.add('nav-highlight-pulse');
+                    setTimeout(() => {
+                        card.classList.remove('nav-highlight-pulse');
+                    }, 1400);
+                }
+            }
+        }
+
+        document.querySelectorAll('a[href*="#"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                const url = new URL(link.href);
+                if (url.pathname === window.location.pathname || (url.pathname.endsWith('/') && window.location.pathname.endsWith('index.html')) || window.location.pathname === '/' || url.pathname === '') {
+                    const hash = url.hash.substring(1);
+                    if (hash) {
+                        e.preventDefault();
+                        closeDrawer();
+                        triggerHighlight(hash);
+                    }
+                }
+            });
+        });
+
+        window.addEventListener('load', () => {
+            if (window.location.hash) {
+                const hashId = window.location.hash.substring(1);
+                setTimeout(() => {
+                    triggerHighlight(hashId);
+                }, 300);
+            }
+        });
+
+        // Auto-pause background video after 5 loops
+        const bgVideo = document.querySelector('.bg-video');
+        if (bgVideo) {
+            let loopCount = 0;
+            let lastTime = 0;
+            bgVideo.addEventListener('timeupdate', () => {
+                if (lastTime - bgVideo.currentTime > 1) {
+                    loopCount++;
+                    if (loopCount >= 5) {
+                        bgVideo.pause();
+                        bgVideo.removeAttribute('loop');
+                        console.log("Background video paused after 5 loops to save resources.");
+                    }
+                }
+                lastTime = bgVideo.currentTime;
+            });
+        }
+    </script>
+</body>
+</html>

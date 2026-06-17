@@ -11,6 +11,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <!-- Main Style Sheet -->
     <link rel="stylesheet" href="style.css">
+    <!-- Theme Initialization to prevent FOUC -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            } else {
+                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                document.documentElement.setAttribute('data-theme', prefersLight ? 'light' : 'dark');
+            }
+        })();
+    </script>
 </head>
 <body>
 
@@ -30,21 +42,39 @@
                 SkillEd<span>.Co</span>
             </a>
             
-            <button class="drawer-toggle-btn" id="drawer-toggle" aria-label="Toggle Navigation Hub">
-                <span class="drawer-toggle-text">EXPLORE</span>
-                <span class="drawer-toggle-icon">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Color Theme">
+                    <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                     </svg>
-                </span>
-            </button>
+                    <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="drawer-toggle-btn" id="drawer-toggle" aria-label="Toggle Navigation Hub">
+                    <span class="drawer-toggle-text">EXPLORE</span>
+                    <span class="drawer-toggle-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                </button>
+            </div>
         </div>
     </header>
 
     <main>
         <!-- Dynamic Quotes Portal -->
         <section class="quotes-portal-section" id="quotes-portal">
-            <div class="container quotes-container">
+            <div class="quotes-container">
                 <div class="quote-slider">
                     <!-- Quote 1 -->
                     <div class="quote-card active" data-index="0">
@@ -237,7 +267,112 @@
                 </div>
             </div>
         </div>
-    </footer>
+    <!-- Floating Help Desk Button & Menu -->
+    <div class="floating-help-container" id="floating-help-container">
+        <!-- Help Menu Popup -->
+        <div class="help-popup-card" id="help-popup-card">
+            <div class="helper-header">
+                <div class="helper-icon-wrapper">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                </div>
+                <h3>Quick Help Desk</h3>
+            </div>
+            <p class="helper-desc">Find fast answers, download syllabus sheets, or coordinate school seminar requests.</p>
+            
+            <div class="helper-links-grid">
+                <a href="seminars.html#contact" class="helper-link-item">
+                    <div class="item-icon-box booking-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </div>
+                    <div class="item-details">
+                        <h5>Request a Seminar</h5>
+                        <p>Register your school for free lectures.</p>
+                    </div>
+                    <div class="item-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </a>
+
+                <a href="seminars.html#contact" class="helper-link-item">
+                    <div class="item-icon-box volunteer-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <div class="item-details">
+                        <h5>Volunteer as Mentor</h5>
+                        <p>Share your skills with Indian students.</p>
+                    </div>
+                    <div class="item-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </a>
+
+                <a href="resources.html" class="helper-link-item">
+                    <div class="item-icon-box resources-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="item-details">
+                        <h5>Resource Downloads</h5>
+                        <p>Access syllabus sheets, slides, & guides.</p>
+                    </div>
+                    <div class="item-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </a>
+
+                <a href="mailto:info@skilled.co" class="helper-link-item">
+                    <div class="item-icon-box trust-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <div class="item-details">
+                        <h5>Email Helpdesk</h5>
+                        <p>Direct contact with trust coordinators.</p>
+                    </div>
+                    <div class="item-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Floating Button Trigger -->
+        <button class="floating-help-btn" id="floating-help-btn" aria-label="Open Help Desk">
+            <span class="help-btn-icon">?</span>
+        </button>
+
+        <!-- Tooltip -->
+        <span class="help-tooltip" id="help-tooltip">Any help?</span>
+    </div>
 
     <!-- Interactive JS Controller -->
     <script>
@@ -381,7 +516,7 @@
             }
         });
 
-        // Auto-pause background video after 5 loops
+        // Auto-pause background video after 1 loop
         const bgVideo = document.querySelector('.bg-video');
         if (bgVideo) {
             let loopCount = 0;
@@ -389,13 +524,65 @@
             bgVideo.addEventListener('timeupdate', () => {
                 if (lastTime - bgVideo.currentTime > 1) {
                     loopCount++;
-                    if (loopCount >= 5) {
+                    if (loopCount >= 1) {
                         bgVideo.pause();
                         bgVideo.removeAttribute('loop');
-                        console.log("Background video paused after 5 loops to save resources.");
+                        console.log("Background video paused after 1 loop to save resources.");
                     }
                 }
                 lastTime = bgVideo.currentTime;
+            });
+        }
+
+        // Theme Toggle Logic
+        const themeToggle = document.getElementById('theme-toggle');
+        if (themeToggle) {
+            themeToggle.addEventListener('click', () => {
+                const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+                const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+            });
+        }
+
+        // Floating Help Desk Trigger Logic
+        const helpBtn = document.getElementById('floating-help-btn');
+        const helpPopup = document.getElementById('help-popup-card');
+        const helpIcon = helpBtn ? helpBtn.querySelector('.help-btn-icon') : null;
+        const helpTooltip = document.getElementById('help-tooltip');
+
+        if (helpBtn && helpPopup) {
+            helpBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isActive = helpPopup.classList.toggle('active');
+                helpBtn.classList.toggle('active');
+                
+                if (isActive) {
+                    if (helpIcon) helpIcon.textContent = '×';
+                    if (helpTooltip) {
+                        helpTooltip.style.opacity = '0';
+                        helpTooltip.style.pointerEvents = 'none';
+                    }
+                } else {
+                    if (helpIcon) helpIcon.textContent = '?';
+                    if (helpTooltip) {
+                        helpTooltip.style.opacity = '';
+                        helpTooltip.style.pointerEvents = '';
+                    }
+                }
+            });
+
+            // Close popup when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!helpPopup.contains(e.target) && !helpBtn.contains(e.target)) {
+                    helpPopup.classList.remove('active');
+                    helpBtn.classList.remove('active');
+                    if (helpIcon) helpIcon.textContent = '?';
+                    if (helpTooltip) {
+                        helpTooltip.style.opacity = '';
+                        helpTooltip.style.pointerEvents = '';
+                    }
+                }
             });
         }
     </script>
